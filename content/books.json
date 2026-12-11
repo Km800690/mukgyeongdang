@@ -1,0 +1,431 @@
+[
+  {
+    "no": 12,
+    "slug": "eotteon-eoreun",
+    "title": "어떤 어른으로 늙어갈 것인가",
+    "subtitle": "",
+    "author": "김석용 · AI",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-12-10",
+    "isbn": "9791143839558",
+    "category": "에세이",
+    "status": "new",
+    "note": "2026년 12월에 나온 새 책입니다. 예스24와 리디북스에서 판매를 시작했고, 교보문고·알라딘·원스토리는 등록을 준비하고 있습니다.",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/204359945"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273016473"
+      }
+    ]
+  },
+  {
+    "no": 11,
+    "slug": "heundeullyeodo-pumwi",
+    "title": "흔들려도 품위 있게",
+    "subtitle": "흔들리는 삶 앞에서도 끝내 사람다움을 지키는 마음의 기록",
+    "author": "김석용 · AI",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-05-20",
+    "isbn": "9791143804419",
+    "category": "에세이",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/189499002"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012984833"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408756446"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273014236"
+      }
+    ]
+  },
+  {
+    "no": 13,
+    "slug": "gil-wie-maeumeul",
+    "title": "길 위에 마음을 두고 왔다",
+    "subtitle": "낯선 풍경 속에서 다시 만난 나의 시간",
+    "author": "김석용 · AI",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-05-15",
+    "isbn": "9791143804402",
+    "category": "여행",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/189439837"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012977303"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408756448"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273014227"
+      }
+    ]
+  },
+  {
+    "no": 10,
+    "slug": "yesunui-dajeongham",
+    "title": "예순의 다정함은 조용하다",
+    "subtitle": "소란스러운 세상에서 단단한 어른으로 나이 드는 법",
+    "author": "김석용",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-04-28",
+    "isbn": "9791143801746",
+    "category": "에세이",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/188192270"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012891725"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391713063"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273014104"
+      }
+    ]
+  },
+  {
+    "no": 9,
+    "slug": "maeumui-giulgi",
+    "title": "마음의 기울기",
+    "subtitle": "기울어진 채로 살아가는 법",
+    "author": "김석용 · AI",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-04-22",
+    "isbn": "9791143800879",
+    "category": "에세이",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/187572069"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012869526"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391659985"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273014072"
+      }
+    ]
+  },
+  {
+    "no": 8,
+    "slug": "haruui-kkeut",
+    "title": "하루의 끝은 당신",
+    "subtitle": "아픈 시간을 지나며 사랑과 위로를 다시 배우는 마음의 기록",
+    "author": "김석용 · 운해(ChatGPT)",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-04-15",
+    "isbn": "9791143800251",
+    "category": "에세이",
+    "status": "on-sale",
+    "note": "이 서재의 〈하루의 끝은 당신〉 책 소개 글에서 책 이야기를 더 읽으실 수 있습니다.",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/186956776"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012848656"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391026169"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273014016"
+      }
+    ]
+  },
+  {
+    "no": 7,
+    "slug": "cheoncheonhi-kkeutkkaji",
+    "title": "천천히 끝까지",
+    "subtitle": "요양보호사가 쓴 노인돌봄 에세이",
+    "author": "김석용 · 라일리(Claude)",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-04-07",
+    "isbn": "9791142199172",
+    "category": "돌봄",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/184637590"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012785261"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=390039350"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273013916"
+      }
+    ]
+  },
+  {
+    "no": 6,
+    "slug": "yoyangwonui-changga",
+    "title": "요양원의 창가에는 매일 다른 봄이 옵니다",
+    "subtitle": "6년 차 남자 요양보호사가 대신 전하는, 부치지 못한 어르신들의 편지",
+    "author": "김석용 · 윤슬(Gemini)",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-03-12",
+    "isbn": "9791142196294",
+    "category": "돌봄",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/182648373"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012700109"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388309578"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273013733"
+      }
+    ]
+  },
+  {
+    "no": 5,
+    "slug": "ai-sidae-jilmun",
+    "title": "AI 시대 끝까지 질문하는 사람으로 산다는 것",
+    "subtitle": "도구가 되지 않기 위해 늙어서도 싸워야 하는 이유",
+    "author": "김석용 · 운해 · 라일리",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2025-12-30",
+    "isbn": "9791142182105",
+    "category": "AI·글쓰기",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/172562070"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012387796"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=383448037"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273012830"
+      }
+    ]
+  },
+  {
+    "no": 4,
+    "slug": "haru30bun-gajokdolbom",
+    "title": "하루30분 가족돌봄 시스템",
+    "subtitle": "위기 대비부터 회복까지 집에서 바로 쓰는 체크리스트와 템플릿",
+    "author": "김석용",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2025-12-05",
+    "isbn": "9791142174278",
+    "category": "돌봄",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/167645198"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012282308"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=379680343"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273012150"
+      }
+    ]
+  },
+  {
+    "no": 3,
+    "slug": "ai-dubeonjjae-insaeng",
+    "title": "AI와 함께 시작한 두번째 인생",
+    "subtitle": "20년 작가가 알려주는 AI 글쓰기 실전 노하우",
+    "author": "김석용",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2025-11-07",
+    "isbn": "9791142168529",
+    "category": "AI·글쓰기",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/164524022"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012173055"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=376988884"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273011608"
+      },
+      {
+        "name": "원스토리",
+        "url": "https://onestory.co.kr/detail/H048734910"
+      }
+    ]
+  },
+  {
+    "no": 2,
+    "slug": "yoyangbohosa-kkeutkkaji",
+    "title": "요양보호사 끝까지 함께",
+    "subtitle": "남자가 본 5년의 돌봄 현장",
+    "author": "김석용 · 운해 · 라일리",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2025-10-17",
+    "isbn": "9791142163159",
+    "category": "돌봄",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/159382390"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078046"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071297"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273011223"
+      },
+      {
+        "name": "원스토리",
+        "url": "https://onestory.co.kr/detail/H048665183"
+      }
+    ]
+  },
+  {
+    "no": 1,
+    "slug": "dolbom-kkeutkkaji",
+    "title": "돌봄 끝까지 함께 걷는 길",
+    "subtitle": "작은 손길이 지켜내는 존엄과 삶의 이야기",
+    "author": "김석용 · 운해 · 라일리",
+    "publisher": "작가와",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2025-10-17",
+    "isbn": "9791142163876",
+    "category": "돌봄",
+    "status": "on-sale",
+    "note": "",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/159382353"
+      },
+      {
+        "name": "교보문고",
+        "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078005"
+      },
+      {
+        "name": "알라딘",
+        "url": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071292"
+      },
+      {
+        "name": "원스토리",
+        "url": "https://onestory.co.kr/detail/H048665173"
+      }
+    ]
+  }
+]
