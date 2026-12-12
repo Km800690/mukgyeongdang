@@ -442,14 +442,19 @@ RELATED = {
 
 def build_post(p, prev_post, next_post):
     body_parts = []
+    # 사진은 inlineImages(여러 장) 또는 inlineImage(한 장)로 적는다.
+    # after 는 "몇 번째 문단 뒤에 놓을지"이다.
+    inline_images = list(p.get("inlineImages") or [])
+    if p.get("inlineImage"):
+        inline_images.append(p["inlineImage"])
     for i, para in enumerate(p["body"], start=1):
         body_parts.append(f"        <p>{rich(para)}</p>")
-        inline = p.get("inlineImage")
-        if inline and inline["after"] == i:
-            body_parts.append(
-                f'        <figure class="prose-figure"><img src="../{inline["src"]}" '
-                f'alt="{esc(inline["alt"])}" loading="lazy" decoding="async"></figure>'
-            )
+        for inline in inline_images:
+            if inline["after"] == i:
+                body_parts.append(
+                    f'        <figure class="prose-figure"><img src="../{inline["src"]}" '
+                    f'alt="{esc(inline["alt"])}" loading="lazy" decoding="async"></figure>'
+                )
     prose = "\n".join(body_parts)
 
     related = ""
