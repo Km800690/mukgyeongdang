@@ -7,8 +7,8 @@
 
 ```
 mukgyeongdang-site/
-├─ index.html          ← 첫 화면 (서재 소개 · 출간 도서 13권 · 에세이 6편 · 여행기 2편 · 작가 소개)
-├─ posts/              ← 글 8편의 낱장 페이지 (각각 고유 주소)
+├─ index.html          ← 첫 화면 (서재 소개 · 출간 도서 13권 · 에세이 7편 · 여행기 2편 · 작가 소개)
+├─ posts/              ← 글 9편의 낱장 페이지 (각각 고유 주소)
 ├─ images/
 │   ├─ author.jpg      ← 작가 소개 사진 (author-small.jpg 는 작은 화면용)
 │   ├─ seal.svg        ← 브라우저 탭 아이콘(墨)

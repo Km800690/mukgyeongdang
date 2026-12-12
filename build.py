@@ -427,6 +427,11 @@ RELATED = {
         ["《하루의 끝은 당신》은 아픈 시간을 지나며 사랑과 위로를 다시 배우는 마음의 기록입니다.",
          "[예스24에서 책 보기](https://www.yes24.com/product/goods/186956776) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012848656) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391026169) · [리디북스](https://ridibooks.com/books/5273014016)"],
     ),
+    "ibal-so-ui-ja": (
+        "이 글과 함께 읽기",
+        ["《흔들려도 품위 있게》 — 흔들리는 삶 앞에서도 끝내 사람다움을 지키는 마음의 기록, 김석용 지음",
+         "[예스24에서 책 보기](https://www.yes24.com/product/goods/189499002) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012984833) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408756446) · [리디북스](https://ridibooks.com/books/5273014236)"],
+    ),
     "trimming-nails": (
         "함께 읽기",
         ["《천천히 끝까지》 — 요양보호사가 쓴 노인돌봄 에세이, 김석용 지음",
