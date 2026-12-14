@@ -66,6 +66,7 @@ def head(title, description, canonical=None, og_type="website", og_image=None, e
         f'<meta name="description" content="{esc(description)}">',
         f'<meta name="author" content="{esc(AUTHOR)}">',
         '<meta name="robots" content="index,follow">',
+        '<meta name="naver-site-verification" content="d4203f2225c69a521c12d6964ba9f2c4e12a9b93" />',
         '<meta name="theme-color" content="#f8f4ea">',
         f'<meta property="og:type" content="{og_type}">',
         f'<meta property="og:site_name" content="{esc(SITE_NAME)}">',
