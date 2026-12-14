@@ -74,9 +74,10 @@ def head(title, description, canonical=None, og_type="website", og_image=None, e
         '<meta property="og:locale" content="ko_KR">',
         '<meta name="twitter:card" content="summary_large_image">',
     ]
-    if canonical and BASE:
-        tags.append(f'<link rel="canonical" href="{esc(url_for(canonical))}">')
-        tags.append(f'<meta property="og:url" content="{esc(url_for(canonical))}">')
+    if canonical is not None and BASE:
+        canon_url = f"{BASE}/{canonical}".rstrip("/") + ("/" if not canonical else "")
+        tags.append(f'<link rel="canonical" href="{esc(canon_url)}">')
+        tags.append(f'<meta property="og:url" content="{esc(canon_url)}">')
     if og_image:
         tags.append(f'<meta property="og:image" content="{esc(url_for(og_image))}">')
         tags.append(f'<meta name="twitter:image" content="{esc(url_for(og_image))}">')
@@ -310,7 +311,7 @@ def build_index():
     doc = head(
         SITE_NAME,
         SITE["description"],
-        canonical="index.html",
+        canonical="",
         og_image="images/og.jpg",
         extra='<script type="application/ld+json">'
         + json.dumps([ld_site, ld_books], ensure_ascii=False)
