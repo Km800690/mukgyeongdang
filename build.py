@@ -187,6 +187,15 @@ def book_card(b, prefix=""):
         pid, label = POST_OF_BOOK[b["slug"]]
         reading = f'<p class="book-reading"><a href="{prefix}posts/{pid}.html">{label} &rarr;</a></p>'
 
+    meta_rows = [
+        f'<div><dt>지은이</dt><dd>{esc(b["author"])}</dd></div>',
+        f'<div><dt>발행</dt><dd>{fmt_date(b["published"])} · {esc(b["publisher"])}</dd></div>',
+    ]
+    if b.get("price"):
+        meta_rows.append(f'<div><dt>정가</dt><dd>{esc(b["price"])} · {esc(b["format"])}</dd></div>')
+    if b.get("isbn"):
+        meta_rows.append(f'<div><dt>ISBN</dt><dd>{esc(b["isbn"])}</dd></div>')
+    meta = "\n            ".join(meta_rows)
     cover_class = CATEGORY_HUE.get(b["category"], "cover-essay")
     number = f'<p class="book-no">제{b["no"]}권 · {esc(b["category"])} {badge}</p>'
 
@@ -203,10 +212,7 @@ def book_card(b, prefix=""):
           <h3>{esc(b["title"])}</h3>
           {sub}
           <dl class="book-meta">
-            <div><dt>지은이</dt><dd>{esc(b["author"])}</dd></div>
-            <div><dt>발행</dt><dd>{fmt_date(b["published"])} · {esc(b["publisher"])}</dd></div>
-            <div><dt>정가</dt><dd>{esc(b["price"])} · {esc(b["format"])}</dd></div>
-            <div><dt>ISBN</dt><dd>{esc(b["isbn"])}</dd></div>
+            {meta}
           </dl>
           {note}
           <div class="stores">{stores}</div>
@@ -291,7 +297,7 @@ def build_index():
                     "name": b["title"],
                     "author": {"@type": "Person", "name": AUTHOR},
                     "publisher": {"@type": "Organization", "name": b["publisher"]},
-                    "isbn": b["isbn"],
+                    **({"isbn": b["isbn"]} if b.get("isbn") else {}),
                     "bookFormat": "https://schema.org/EBook",
                     "inLanguage": "ko",
                     "datePublished": b["published"],
@@ -329,7 +335,7 @@ def build_index():
       <p class="hero-sub">김석용의 서재</p>
       <p class="hero-lead">책을 덮고 난 저녁부터 남도로 떠난 아침까지,<br>일상에서 길어 올린 에세이와 여행기를 모았습니다.</p>
       <div class="hero-actions">
-        <a class="btn btn-solid" href="#books">출간 도서 13권</a>
+        <a class="btn btn-solid" href="#books">출간 도서 14권</a>
         <a class="btn btn-line" href="#essays">글 읽기</a>
       </div>
     </div>
@@ -363,7 +369,7 @@ def build_index():
     <div class="section-head">
       <p class="eyebrow">BOOKS</p>
       <h2 id="books-title">출간 도서</h2>
-      <p class="section-lead">돌봄과 요양, AI 시대의 글쓰기, 마음과 여행에 대해 쓴 13권입니다. 모두 전자책이며, 아래 서점에서 바로 사실 수 있습니다.</p>
+      <p class="section-lead">돌봄과 요양, AI 시대의 글쓰기, 마음과 여행에 대해 쓴 14권입니다. 모두 전자책이며, 아래 서점에서 바로 사실 수 있습니다.</p>
     </div>
     <div class="filters" role="group" aria-label="도서 분류">{chips}</div>
     <ul class="book-grid" id="book-grid">{book_items}
@@ -402,7 +408,7 @@ def build_index():
         <h2 id="about-title">작가 김석용</h2>
         <p>경북 영덕의 바닷가 마을에서 자랐습니다. 영남대학교에서 국어국문학을 공부하고, 열다섯 해를 해외에서 보냈습니다. 미국과 호주, 일본을 오가며 일했고, 인도네시아 공장과 베트남 선발대의 현장에도 있었습니다. 그 시절 현지 직원들과 나눈 점심 한 끼의 기억이 지금도 남아 있습니다.</p>
         <p>지금은 남양주 별내에 살며 낮에는 요양보호사로 일합니다. 새벽에는 책을 읽고 글을 씁니다. 돌봄 현장에서 배운 것은, 대부분의 돌봄이 손톱을 깎고 물 한 잔을 건네는 작은 일이라는 점이었습니다.</p>
-        <p>그 작은 일들이 남긴 이야기를 에세이로 써서 지금까지 전자책 13권을 냈습니다. 아내와 함께 떠난 남도의 길, 읽고 난 뒤에 남는 질문, 늙어가는 일에 대한 생각도 이 서재에 한 편씩 놓아둡니다.</p>
+        <p>그 작은 일들이 남긴 이야기를 에세이로 써서 지금까지 전자책 14권을 냈습니다. 아내와 함께 떠난 남도의 길, 읽고 난 뒤에 남는 질문, 늙어가는 일에 대한 생각도 이 서재에 한 편씩 놓아둡니다.</p>
         <p>예순을 넘어서도 일하고, 사랑하고, 배우며 살아가는 일. 그 기록이 이곳 묵경당에 있습니다.</p>
         <ul class="elsewhere">
           <li><a href="https://brunch.co.kr/@km800690" target="_blank" rel="noopener">브런치 · 화려한명사 김석용</a></li>
