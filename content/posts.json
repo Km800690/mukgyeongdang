@@ -1,5 +1,27 @@
 [
  {
+  "id": "olhae-ilgeun-chaek-dasi-pyeolchigo-sipeun-han-gwon",
+  "title": "올해 읽은 책 중 다시 펼치고 싶은 한 권",
+  "genre": "에세이",
+  "date": "2026.12.23",
+  "excerpt": "연말 책장 앞에서 손이 오래 머무는 한 권, 장재형의 『마흔에 읽는 니체』를 다시 펼치는 마음.",
+  "cover": "images/posts/olhae-ilgeun-chaek-dasi-pyeolchigo-sipeun-han-gwon.webp",
+  "coverAlt": "연말 책장 앞 다시 펼치고 싶은 책 한 권",
+  "body": [
+   "연말이 되면 책장 앞에서 한참 서 있게 된다. 올해 읽은 책들이 나란히 꽂혀 있고, 그중 한 권에 손이 오래 머문다. 내게는 장재형의 『마흔에 읽는 니체』다.",
+   "마흔에 읽는 책을 예순을 넘겨 다시 읽는 일은 묘하다. 젊은 날의 질문이 아니라, 지금의 삶이 문장마다 겹쳐 보인다. 요양원 복도에서 만나는 어르신들의 하루, 강남 글쓰기 모임에서 나누는 말, 저녁 식탁에 앉아 돌아보는 한 해까지.",
+   "책은 그대로인데 읽는 사람이 달라져 있다. 그래서 다시 펼치는 책은 새 책보다 솔직하다. 내가 어디까지 왔는지, 무엇을 아직 붙들고 있는지를 조용히 보여 준다.",
+   "내년에도 나는 이 책을 다시 펼칠 것이다. 밑줄 친 문장이 또 다르게 읽히는 날, 그날의 나를 만나고 싶다.",
+   "올해 당신의 책장에서 다시 손이 가는 한 권은 무엇입니까.",
+   "『길 위에 마음을 두고 왔다』 https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012977303"
+  ],
+  "inlineImage": {
+   "after": 3,
+   "src": "images/posts/olhae-ilgeun-chaek-dasi-pyeolchigo-sipeun-han-gwon-2.webp",
+   "alt": "책상 위 다시 펼친 책과 따뜻한 차"
+  }
+ },
+ {
   "id": "gyeoul-ot-danchu",
   "title": "겨울 외투의 단추를 꿰매는 오후",
   "genre": "에세이",
