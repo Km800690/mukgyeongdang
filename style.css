@@ -216,6 +216,12 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.35;
 .guide-body p { margin: 0; font-size: .9rem; color: var(--ink-3); line-height: 1.85; }
 
 /* ───────────── 도서 */
+.books-group { margin-bottom: 2.4rem; }
+.books-group:last-of-type { margin-bottom: 0; }
+.books-subtitle {
+  font-family: var(--serif); font-size: 1.25rem; margin: 0 0 .45rem; color: var(--ink);
+}
+.books-group-lead { margin: 0 0 1.1rem; font-size: .9rem; color: var(--muted); line-height: 1.75; }
 .filters {
   display: flex; gap: .5rem; flex-wrap: wrap; margin-bottom: 1.8rem;
 }

@@ -5,6 +5,7 @@
   /* 갈래 고르기 */
   var chips = Array.prototype.slice.call(document.querySelectorAll("[data-filter]"));
   var books = Array.prototype.slice.call(document.querySelectorAll(".book"));
+  var bookGroups = Array.prototype.slice.call(document.querySelectorAll("[data-books-group]"));
   var empty = document.getElementById("filter-empty");
 
   chips.forEach(function (chip) {
@@ -18,6 +19,10 @@
         var ok = filter === "전체" || book.getAttribute("data-cat") === filter;
         book.hidden = !ok;
         if (ok) shown += 1;
+      });
+      bookGroups.forEach(function (group) {
+        var visible = group.querySelectorAll(".book:not([hidden])").length;
+        group.hidden = visible === 0;
       });
       if (empty) empty.hidden = shown > 0;
     });

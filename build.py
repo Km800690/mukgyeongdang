@@ -9,7 +9,7 @@ index.html, posts/*.html, sitemap.xml, robots.txt 를 만든다.
 
 새 글을 더할 때: content/posts.json 에 항목을 하나 더하고 build.py 를 실행한다.
 새 책을 더할 때: content/books.json 에 항목을 하나 더하고 build.py 를 실행한다.
-(목록은 발행일 최신순으로 자동 정렬된다.)
+(출간 도서는 권 번호 내림차순으로, 출간 예정 도서는 따로 표시된다.)
 """
 import html
 import json
@@ -173,7 +173,7 @@ def book_card(b, prefix=""):
     if status == "new":
         badge = '<span class="badge">신간</span>'
     elif status == "upcoming":
-        badge = '<span class="badge badge-wait">등록 예정</span>'
+        badge = '<span class="badge badge-wait">출간 예정</span>'
 
     sub = f'<p class="book-sub">{esc(b["subtitle"])}</p>' if b.get("subtitle") else ""
     note = f'<p class="book-note">{esc(b["note"])}</p>' if b.get("note") else ""
@@ -187,17 +187,34 @@ def book_card(b, prefix=""):
         pid, label = POST_OF_BOOK[b["slug"]]
         reading = f'<p class="book-reading"><a href="{prefix}posts/{pid}.html">{label} &rarr;</a></p>'
 
-    meta_rows = [
-        f'<div><dt>지은이</dt><dd>{esc(b["author"])}</dd></div>',
-        f'<div><dt>발행</dt><dd>{fmt_date(b["published"])} · {esc(b["publisher"])}</dd></div>',
-    ]
+    if status == "upcoming":
+        scheduled = b.get("scheduled_submission") or b.get("published") or ""
+        meta_rows = [
+            f'<div><dt>지은이</dt><dd>{esc(b["author"])}</dd></div>',
+            '<div><dt>상태</dt><dd>출간 예정 · 아직 출간 전</dd></div>',
+        ]
+        if scheduled:
+            meta_rows.append(
+                f'<div><dt>제출 예정</dt><dd>{fmt_date(scheduled)} · {esc(b["publisher"])} 출판사</dd></div>'
+            )
+    else:
+        meta_rows = [
+            f'<div><dt>지은이</dt><dd>{esc(b["author"])}</dd></div>',
+            f'<div><dt>발행</dt><dd>{fmt_date(b["published"])} · {esc(b["publisher"])}</dd></div>',
+        ]
     if b.get("price"):
         meta_rows.append(f'<div><dt>정가</dt><dd>{esc(b["price"])} · {esc(b["format"])}</dd></div>')
     if b.get("isbn"):
         meta_rows.append(f'<div><dt>ISBN</dt><dd>{esc(b["isbn"])}</dd></div>')
     meta = "\n            ".join(meta_rows)
     cover_class = CATEGORY_HUE.get(b["category"], "cover-essay")
-    number = f'<p class="book-no">제{b["no"]}권 · {esc(b["category"])} {badge}</p>'
+    if status == "upcoming":
+        number = f'<p class="book-no">출간 예정 · {esc(b["category"])} {badge}</p>'
+        imprint = "출간 예정"
+    else:
+        number = f'<p class="book-no">제{b["no"]}권 · {esc(b["category"])} {badge}</p>'
+        imprint = "작가와"
+    stores_block = f'<div class="stores">{stores}</div>' if stores else ""
 
     return f"""
       <li class="book" id="book-{esc(b['slug'])}" data-cat="{esc(b["category"])}"
@@ -205,7 +222,7 @@ def book_card(b, prefix=""):
         <div class="book-cover {cover_class}" aria-hidden="true">
           <span class="cover-kicker">김석용</span>
           <span class="cover-title">{esc(b["title"])}</span>
-          <span class="cover-imprint">작가와</span>
+          <span class="cover-imprint">{imprint}</span>
         </div>
         <div class="book-body">
           {number}
@@ -215,7 +232,7 @@ def book_card(b, prefix=""):
             {meta}
           </dl>
           {note}
-          <div class="stores">{stores}</div>
+          {stores_block}
           {reading}
         </div>
       </li>"""
@@ -244,15 +261,28 @@ POSTS_SORTED = sorted(POSTS, key=lambda p: p["date"], reverse=True)
 def search_json(prefix):
     """모든 페이지가 같은 검색 색인을 쓰도록 JSON 을 만든다.
     prefix 는 글 페이지에서 '../', 색인 페이지에서 빈 문자열."""
+    upcoming_books = [b for b in BOOKS if b.get("status") == "upcoming"]
+    published_books = sorted(
+        (b for b in BOOKS if b.get("status") != "upcoming"),
+        key=lambda b: b["no"],
+        reverse=True,
+    )
     items = [
         {
-            "type": "책",
+            "type": "출간 예정" if b.get("status") == "upcoming" else "책",
             "title": b["title"],
-            "desc": (b.get("subtitle") or (b["author"] + " · " + b["category"])),
+            "desc": (
+                ("출간 예정 · " + b["subtitle"])
+                if b.get("status") == "upcoming" and b.get("subtitle")
+                else (b.get("subtitle") or (b["author"] + " · " + b["category"]))
+            ),
             "url": f'{prefix}index.html#book-{b["slug"]}',
-            "text": " ".join([b["title"], b.get("subtitle", ""), b["author"], b["category"]]),
+            "text": " ".join(
+                [b["title"], b.get("subtitle", ""), b["author"], b["category"]]
+                + (["출간 예정"] if b.get("status") == "upcoming" else [])
+            ),
         }
-        for b in sorted(BOOKS, key=lambda b: b["published"], reverse=True)
+        for b in upcoming_books + published_books
     ] + [
         {
             "type": p["genre"],
@@ -268,7 +298,14 @@ def search_json(prefix):
 
 # ---------------------------------------------------------------- 색인 페이지
 def build_index():
-    books_sorted = sorted(BOOKS, key=lambda b: b["published"], reverse=True)
+    upcoming_books = [b for b in BOOKS if b.get("status") == "upcoming"]
+    books_sorted = sorted(
+        (b for b in BOOKS if b.get("status") != "upcoming"),
+        key=lambda b: b["no"],
+        reverse=True,
+    )
+    published_count = len(books_sorted)
+    upcoming_count = len(upcoming_books)
     posts_sorted = POSTS_SORTED
     essays = [p for p in posts_sorted if p["genre"] == "에세이"]
     travels = [p for p in posts_sorted if p["genre"] == "여행기"]
@@ -280,6 +317,19 @@ def build_index():
     )
 
     book_items = "".join(book_card(b) for b in books_sorted)
+    upcoming_items = "".join(book_card(b) for b in upcoming_books)
+    upcoming_block = ""
+    if upcoming_books:
+        upcoming_block = f"""
+    <div class="books-group" data-books-group>
+      <h3 class="books-subtitle">출간 예정 {upcoming_count}권</h3>
+      <p class="books-group-lead">아직 출간되지 않은 책입니다. 서점 구매 링크는 출간 뒤에 연결합니다.</p>
+      <ul class="book-grid">{upcoming_items}
+      </ul>
+    </div>"""
+    books_count_label = f"출간 도서 {published_count}권"
+    if upcoming_books:
+        books_count_label += f" · 출간 예정 {upcoming_count}권"
     essay_cards = "".join(post_card(p) for p in essays)
     travel_cards = "".join(post_card(p) for p in travels)
 
@@ -335,7 +385,7 @@ def build_index():
       <p class="hero-sub">김석용의 서재</p>
       <p class="hero-lead">책을 덮고 난 저녁부터 남도로 떠난 아침까지,<br>일상에서 길어 올린 에세이와 여행기를 모았습니다.</p>
       <div class="hero-actions">
-        <a class="btn btn-solid" href="#books">출간 도서 14권</a>
+        <a class="btn btn-solid" href="#books">{books_count_label}</a>
         <a class="btn btn-line" href="#essays">글 읽기</a>
       </div>
     </div>
@@ -354,7 +404,7 @@ def build_index():
           <summary>서재 이용 안내</summary>
           <div class="guide-body">
             <h3>책 사기</h3>
-            <p>‘출간 도서’에서 책을 고르고, 책 아래 서점 단추를 누르면 그 서점의 책 페이지로 이동합니다. 서점마다 판매 여부가 달라 없는 서점은 단추를 두지 않았습니다.</p>
+            <p>‘출간 도서’에서 책을 고르고, 책 아래 서점 단추를 누르면 그 서점의 책 페이지로 이동합니다. 서점마다 판매 여부가 달라 없는 서점은 단추를 두지 않았습니다. ‘출간 예정’ 도서는 아직 출간 전이라 구매 단추가 없습니다.</p>
             <h3>글 읽기</h3>
             <p>‘에세이’와 ‘여행기’에서 글을 고르면 본문을 읽으실 수 있습니다. 글 아래에는 함께 읽을 책을 적어 두었습니다.</p>
             <h3>찾기</h3>
@@ -369,11 +419,14 @@ def build_index():
     <div class="section-head">
       <p class="eyebrow">BOOKS</p>
       <h2 id="books-title">출간 도서</h2>
-      <p class="section-lead">돌봄과 요양, AI 시대의 글쓰기, 마음과 여행에 대해 쓴 14권입니다. 모두 전자책이며, 아래 서점에서 바로 사실 수 있습니다.</p>
+      <p class="section-lead">돌봄과 요양, AI 시대의 글쓰기, 마음과 여행에 대해 쓴 출간 도서 {published_count}권입니다. 모두 전자책이며, 아래 서점에서 바로 사실 수 있습니다. 출간 예정 {upcoming_count}권은 출간 도서 수에 넣지 않고 따로 표시했습니다.</p>
     </div>
-    <div class="filters" role="group" aria-label="도서 분류">{chips}</div>
-    <ul class="book-grid" id="book-grid">{book_items}
-    </ul>
+    <div class="filters" role="group" aria-label="도서 분류">{chips}</div>{upcoming_block}
+    <div class="books-group" data-books-group>
+      <h3 class="books-subtitle">출간 도서 {published_count}권</h3>
+      <ul class="book-grid" id="book-grid">{book_items}
+      </ul>
+    </div>
     <p class="filter-empty" id="filter-empty" hidden>이 갈래의 책이 아직 없습니다.</p>
   </section>
 
@@ -580,4 +633,6 @@ if __name__ == "__main__":
     build_index()
     build_posts()
     build_seo_files()
-    print(f"built: index.html, {len(POSTS)} posts, {len(BOOKS)} books")
+    print(f"built: index.html, {len(POSTS)} posts, {len(BOOKS)} books "
+          f"({sum(1 for b in BOOKS if b.get('status') != 'upcoming')} published, "
+          f"{sum(1 for b in BOOKS if b.get('status') == 'upcoming')} upcoming)")
