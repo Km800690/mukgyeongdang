@@ -24,13 +24,26 @@
     "author": "김석용 · 운해(AI)",
     "publisher": "작가와",
     "format": "전자책(ePub)",
-    "price": "",
-    "published": "2026-12-20",
-    "isbn": "",
+    "price": "10,000원",
+    "published": "2026-12-26",
+    "isbn": "9791143843401",
     "category": "에세이",
     "status": "new",
-    "note": "본문 5부 20장, 에필로그 「내일도 나는 오늘을 살 것이다」. 서점 구매 링크는 확인되는 대로 연결합니다.",
-    "stores": []
+    "note": "본문 5부 20장, 에필로그 「내일도 나는 오늘을 살 것이다」.",
+    "stores": [
+      {
+        "name": "북큐브",
+        "url": "https://www.bookcube.com/detail.asp?series_num=926102457"
+      },
+      {
+        "name": "교보eBook",
+        "url": "https://ebook-product.kyobobook.co.kr/ebook/E000013990533"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273016609"
+      }
+    ]
   },
   {
     "no": 13,
