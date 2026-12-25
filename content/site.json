@@ -1,6 +1,6 @@
 {
   "title": "묵경당 · 김석용의 서재",
-  "description": "김석용 작가의 서재 묵경당. 요양보호사로 일하며 쓴 돌봄과 마음의 에세이, 남도 여행기, 그리고 출간 도서 14권과 출간 예정 1권을 한곳에서 만나 보세요.",
+  "description": "김석용 작가의 서재 묵경당. 요양보호사로 일하며 쓴 돌봄과 마음의 에세이, 남도 여행기, 그리고 출간 도서 16권을 한곳에서 만나 보세요.",
   "author": "김석용",
   "base_url": "https://km800690.github.io/mukgyeongdang",
   "note": "base_url 은 사이트를 인터넷에 올린 뒤 실제 주소(예: https://km800690.github.io/mukgyeongdang)를 적고 build.py 를 다시 실행하면 canonical·OG·sitemap.xml 이 그 주소로 만들어진다."

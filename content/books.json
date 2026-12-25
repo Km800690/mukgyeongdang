@@ -1,6 +1,23 @@
 [
   {
-    "no": null,
+    "no": 16,
+    "slug": "bokdoui-kkeut-salmi-majimak-munteok",
+    "title": "복도의 끝, 삶의 마지막 문턱",
+    "subtitle": "",
+    "author": "김석용",
+    "publisher": "작가와",
+    "format": "",
+    "price": "",
+    "published": "",
+    "registered": "2026-12-25",
+    "isbn": "",
+    "category": "돌봄",
+    "status": "new",
+    "note": "2026년 12월 25일 작가와 출판사에 출판 등록했습니다. 서점 구매 링크는 확인되는 대로 연결합니다.",
+    "stores": []
+  },
+  {
+    "no": 15,
     "slug": "bumonim-dolbom-siljeon-annae",
     "title": "부모님 돌봄 실전 안내",
     "subtitle": "아는 만큼, 곁에 오래 머문다.",
@@ -9,12 +26,12 @@
     "format": "",
     "price": "",
     "published": "",
-    "scheduled_submission": "2026-12-24",
     "isbn": "",
     "category": "돌봄",
-    "status": "upcoming",
-    "note": "2026년 12월 24일 작가와 출판사에 제출 예정입니다. 아직 출간되지 않아 서점 구매 링크는 없습니다.",
-    "stores": []
+    "status": "new",
+    "note": "2026년 12월 24일 작가와 출판사에 출판 등록했습니다. 서점 구매 링크는 확인되는 대로 연결합니다.",
+    "stores": [],
+    "registered": "2026-12-24"
   },
   {
     "no": 14,
@@ -28,7 +45,7 @@
     "published": "2026-12-26",
     "isbn": "9791143843401",
     "category": "에세이",
-    "status": "new",
+    "status": "on-sale",
     "note": "본문 5부 20장, 에필로그 「내일도 나는 오늘을 살 것이다」.",
     "stores": [
       {
