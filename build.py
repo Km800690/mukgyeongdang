@@ -2,7 +2,8 @@
 """묵경당 사이트 빌드 스크립트.
 
 content/books.json, content/posts.json, content/site.json 을 읽어
-index.html, posts/*.html, sitemap.xml, robots.txt 를 만든다.
+index.html, posts/*.html, sitemap.xml, robots.txt, feed.xml(RSS 2.0),
+llms.txt(AI 검색·답변 서비스용 안내) 를 만든다.
 
 사용법:
     python3 build.py
@@ -14,7 +15,8 @@ index.html, posts/*.html, sitemap.xml, robots.txt 를 만든다.
 import html
 import json
 import re
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
+from email.utils import format_datetime
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -40,6 +42,25 @@ def url_for(path):
 def fmt_date(iso):
     y, m, d = iso.split("-")
     return f"{y}.{m}.{d}"
+
+
+KST = timezone(timedelta(hours=9))
+
+
+def iso_date(value):
+    """글 날짜를 YYYY-MM-DD 로 맞춘다. content/posts.json 에는 '2026.12.25' 와
+    '2026-12-28' 두 표기가 섞여 있어 둘 다 받아들인다."""
+    return (value or "").replace(".", "-")
+
+
+def sort_date(post):
+    return iso_date(post["date"])
+
+
+def rss_date(post):
+    """RFC 822 형식(KST +0900). 글 날짜만 있으므로 시각은 00:00:00 으로 둔다."""
+    day = datetime.strptime(iso_date(post["date"]), "%Y-%m-%d").replace(tzinfo=KST)
+    return format_datetime(day)
 
 
 def plain(text):
@@ -79,6 +100,11 @@ def head(title, description, canonical=None, og_type="website", og_image=None, e
         canon_url = f"{BASE}/{canonical}".rstrip("/") + ("/" if not canonical else "")
         tags.append(f'<link rel="canonical" href="{esc(canon_url)}">')
         tags.append(f'<meta property="og:url" content="{esc(canon_url)}">')
+    if BASE:
+        tags.append(
+            f'<link rel="alternate" type="application/rss+xml" title="{esc(SITE_NAME)}" '
+            f'href="{esc(BASE)}/feed.xml">'
+        )
     if og_image:
         tags.append(f'<meta property="og:image" content="{esc(url_for(og_image))}">')
         tags.append(f'<meta name="twitter:image" content="{esc(url_for(og_image))}">')
@@ -135,6 +161,8 @@ def footer(prefix=""):
       <a href="{prefix}index.html#essays">에세이</a>
       <a href="{prefix}index.html#travels">여행기</a>
       <a href="{prefix}index.html#about">작가 소개</a>
+      <a href="{prefix}index.html#faq">자주 묻는 질문</a>
+      <a href="{prefix}feed.xml" type="application/rss+xml">RSS</a>
     </p>
   </div>
 </footer>
@@ -256,7 +284,7 @@ def post_card(p, prefix=""):
 
 
 # ---------------------------------------------------------------- 검색 색인
-POSTS_SORTED = sorted(POSTS, key=lambda p: p["date"], reverse=True)
+POSTS_SORTED = sorted(POSTS, key=sort_date, reverse=True)
 
 
 def search_json(prefix):
@@ -295,6 +323,34 @@ def search_json(prefix):
         for p in POSTS_SORTED
     ]
     return json.dumps(items, ensure_ascii=False)
+
+
+# ---------------------------------------------------------------- 자주 묻는 질문
+# 홈의 FAQ 본문과 FAQPage JSON-LD 가 같은 문구를 쓰도록 한곳에 둔다.
+# 신간 권 번호는 books.json 의 상태(출판 등록 직후·서점 링크 없음)를 그대로 따라간다.
+def faq_items():
+    new_nos = sorted(
+        b["no"] for b in BOOKS if b.get("status") == "new" and not b.get("stores")
+    )
+    new_label = ("·".join(f"제{n}권" for n in new_nos) + " 등") if new_nos else "신간"
+    return [
+        (
+            "김석용 작가의 책은 어디서 구매할 수 있나요?",
+            "출간 도서 각 책 아래 서점 단추(예스24·교보문고·알라딘·리디북스·북큐브·원스토리 등 실제 유통 확인된 서점)를 통해 전자책(ePub)으로 바로 만나실 수 있습니다. 서점마다 유통 여부가 달라 판매 중인 서점만 연결했습니다.",
+        ),
+        (
+            "어떤 주제의 책과 글을 쓰시나요?",
+            "요양원 돌봄 현장과 가족의 마음, 예순 이후의 삶과 관계, AI 시대의 글쓰기와 독서, 남도 여행기를 씁니다.",
+        ),
+        (
+            "묵경당의 글은 얼마나 자주 올라오나요?",
+            "매일 아침 새 에세이 또는 여행기가 한 편씩 올라오며, feed.xml(RSS)을 통해 새 글을 받아 보실 수 있습니다.",
+        ),
+        (
+            "서점에 아직 보이지 않는 신간은 언제 볼 수 있나요?",
+            f"출판 등록 직후의 신간({new_label})은 서점 검수·유통 반영이 끝나는 대로 이 서재에 구매 단추를 연결합니다.",
+        ),
+    ]
 
 
 # ---------------------------------------------------------------- 색인 페이지
@@ -365,6 +421,23 @@ def build_index():
         "author": {"@type": "Person", "name": AUTHOR, "jobTitle": "작가, 요양보호사"},
         "description": SITE["description"],
     }
+    faq = faq_items()
+    ld_faq = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": q,
+                "acceptedAnswer": {"@type": "Answer", "text": a},
+            }
+            for q, a in faq
+        ],
+    }
+    faq_html = "".join(
+        f'\n      <article class="faq-item">\n        <h3 class="faq-q">{esc(q)}</h3>\n        <p class="faq-a">{esc(a)}</p>\n      </article>'
+        for q, a in faq
+    )
 
     doc = head(
         SITE_NAME,
@@ -373,6 +446,9 @@ def build_index():
         og_image="images/og.jpg",
         extra='<script type="application/ld+json">'
         + json.dumps([ld_site, ld_books], ensure_ascii=False)
+        + "</script>\n"
+        + '<script type="application/ld+json">'
+        + json.dumps(ld_faq, ensure_ascii=False)
         + "</script>",
     ).replace("{css}", "style.css").replace("{icon}", "images/seal.svg")
     doc = doc.replace("</head>", '<script defer src="script.js"></script>\n</head>', 1)
@@ -473,6 +549,17 @@ def build_index():
         </ul>
       </div>
     </div>
+  </section>
+
+  <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <p class="section-lead">서재와 책에 대하여 자주 묻는 네 가지입니다.</p>
+    </div>
+    <div class="faq-list">{faq_html}
+    </div>
+    <p class="faq-more"><a href="feed.xml" type="application/rss+xml">새 글을 RSS(feed.xml)로 받아 보기 &rarr;</a></p>
   </section>
 </main>
 {search_dialog()}
@@ -599,7 +686,7 @@ def build_post(p, prev_post, next_post):
 
 
 def build_posts():
-    posts_sorted = sorted(POSTS, key=lambda p: p["date"], reverse=True)
+    posts_sorted = sorted(POSTS, key=sort_date, reverse=True)
     for i, p in enumerate(posts_sorted):
         prev_post = posts_sorted[i + 1] if i + 1 < len(posts_sorted) else None
         next_post = posts_sorted[i - 1] if i > 0 else None
@@ -630,10 +717,178 @@ def build_seo_files():
     )
 
 
+def build_feed():
+    """표준 RSS 2.0 피드(feed.xml)를 만든다. 글 전체를 최신순으로 담는다."""
+    feed_path = ROOT / "feed.xml"
+    if not BASE:
+        feed_path.unlink(missing_ok=True)
+        return
+    posts_sorted = sorted(POSTS, key=sort_date, reverse=True)
+    items = []
+    for p in posts_sorted:
+        link = f"{BASE}/posts/{p['id']}.html"
+        items.append(
+            "    <item>\n"
+            f"      <title>{esc(p['title'])}</title>\n"
+            f"      <link>{esc(link)}</link>\n"
+            f'      <guid isPermaLink="true">{esc(link)}</guid>\n'
+            f"      <category>{esc(p['genre'])}</category>\n"
+            f"      <pubDate>{rss_date(p)}</pubDate>\n"
+            f"      <description>{esc(plain(p['excerpt']))}</description>\n"
+            "    </item>\n"
+        )
+    last_build = (
+        f"    <lastBuildDate>{rss_date(posts_sorted[0])}</lastBuildDate>\n" if posts_sorted else ""
+    )
+    xml = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{esc(SITE_NAME)}</title>\n"
+        f"    <link>{esc(BASE)}/</link>\n"
+        f"    <description>{esc(SITE['description'])}</description>\n"
+        "    <language>ko</language>\n"
+        f'    <atom:link href="{esc(BASE)}/feed.xml" rel="self" type="application/rss+xml"/>\n'
+        + last_build
+        + "".join(items)
+        + "  </channel>\n"
+        "</rss>\n"
+    )
+    feed_path.write_text(xml, encoding="utf-8")
+
+
+def md_text(text):
+    """llms.txt 한 줄에 넣을 글자. **굵게**·링크 표기를 걷고 줄바꿈을 하나로 펴며 대괄호를 막는다."""
+    flat = " ".join(plain(text or "").split())
+    return flat.replace("[", "\\[").replace("]", "\\]")
+
+
+def book_llms_line(b):
+    """books.json 한 권을 llms.txt 한 줄로. 값은 데이터에 있는 그대로만 적는다."""
+    line = f'제{b["no"]}권 《{md_text(b["title"])}》'
+    if b.get("subtitle"):
+        line += f' — {md_text(b["subtitle"])}'
+    meta = [b["category"], f'지은이 {str(b["author"]).replace(" 지음", "").strip()}', b["publisher"]]
+    if b.get("published"):
+        meta.append(f'{fmt_date(b["published"])} 발행')
+    elif b.get("registered"):
+        meta.append(f'{fmt_date(b["registered"])} 출판 등록')
+    if b.get("format"):
+        meta.append(b["format"])
+    if b.get("price"):
+        meta.append(f'정가 {b["price"]}')
+    meta.append(f'ISBN {b["isbn"]}' if b.get("isbn") else "ISBN 미발급")
+    stores = " · ".join(f'[{s["name"]}]({s["url"]})' for s in (b.get("stores") or []))
+    if stores:
+        tail = "서점: " + stores
+    elif b.get("status") == "upcoming":
+        tail = "출간 예정, 아직 출간 전"
+    elif b.get("status") == "new":
+        tail = "출판 등록 완료, 서점 판매 링크 준비 중"
+    else:
+        tail = "서점 판매 링크 준비 중"
+    return f'- {line} | {" · ".join(meta)} | {tail}'
+
+
+def build_llms_txt():
+    """AI 검색·답변 서비스(챗GPT·제미나이·퍼플렉시티 등)가 서재를 정확히 읽고 인용하도록
+    안내하는 llms.txt 를 만든다. 연락처·주소·내부 계정처럼 공개할 필요 없는 정보는 넣지 않는다."""
+    path = ROOT / "llms.txt"
+    if not BASE:
+        path.unlink(missing_ok=True)
+        return
+    books_sorted = sorted(
+        (b for b in BOOKS if b.get("status") != "upcoming"), key=lambda b: b["no"], reverse=True
+    )
+    upcoming_books = sorted(
+        (b for b in BOOKS if b.get("status") == "upcoming"), key=lambda b: b["no"], reverse=True
+    )
+    posts_sorted = sorted(POSTS, key=sort_date, reverse=True)
+    essays = [p for p in posts_sorted if p["genre"] == "에세이"]
+    travels = [p for p in posts_sorted if p["genre"] == "여행기"]
+
+    def post_line(p):
+        return (
+            f'- {fmt_date(iso_date(p["date"]))} · {p["genre"]} · '
+            f'[{md_text(p["title"])}]({BASE}/posts/{p["id"]}.html) — {md_text(p["excerpt"])}'
+        )
+
+    L = []
+    L.append(f"# {SITE_NAME}")
+    L.append("")
+    L.append(
+        "> 김석용 작가의 공식 서재 묵경당입니다. 낮에는 요양보호사로 일하고 새벽에는 책을 읽고 글을 씁니다. "
+        "돌봄 현장에서 만난 사람들과 그 가족의 마음, 늙어가는 일에 대한 생각, 읽고 난 뒤의 질문을 "
+        "에세이와 전자책으로 씁니다. 이 파일은 AI 검색과 답변 서비스가 서재의 책과 글을 정확히 읽고 인용할 수 있도록 정리한 안내입니다."
+    )
+    L.append("")
+    L.append("## 서재")
+    L.append("")
+    L.append(f"- [묵경당 · 김석용의 서재]({BASE}/): 출간 도서 {len(books_sorted)}권과 에세이·여행기 글 {len(posts_sorted)}편을 모은 공식 홈페이지")
+    L.append(f"- [출간 도서 목록]({BASE}/#books): 책별 부제·ISBN·발행일·구매 가능한 서점 링크")
+    L.append(f"- [작가 소개]({BASE}/#about): 김석용 작가와 이 서재의 이야기")
+    L.append(f"- [자주 묻는 질문]({BASE}/#faq): 구매 방법, 주제, 발행 주기, 신간 안내")
+    L.append("")
+    L.append("## 작가")
+    L.append("")
+    L.append(
+        "- 김석용: 경북 영덕의 바닷가 마을에서 자랐습니다. 영남대학교에서 국어국문학을 공부하고 "
+        "열다섯 해를 해외에서 보냈습니다. 지금은 요양보호사로 일하며 새벽에는 책을 읽고 글을 씁니다. "
+        "돌봄 현장에서 배운 것은 대부분의 돌봄이 손톱을 깎고 물 한 잔을 건네는 작은 일이라는 점이었습니다."
+    )
+    L.append(
+        "- 주로 쓰는 주제: 요양원 돌봄 현장과 가족의 마음, 예순 이후의 삶과 관계, AI 시대의 글쓰기와 독서, 남도 여행기"
+    )
+    L.append("")
+    L.append("## 공식 채널")
+    L.append("")
+    L.append("- [브런치 · 화려한명사 김석용](https://brunch.co.kr/@km800690)")
+    L.append("- [티스토리 · 슬기로운 시니어 생활백서](https://idea7033.tistory.com)")
+    L.append("- [네이버 블로그 · 돌봄인생학교](https://blog.naver.com/kimsukyong-no1)")
+    L.append("- [네이버 블로그 · 화려한명사 김석용](https://blog.naver.com/ibin0130)")
+    L.append("- [유튜브 · 김석용](https://www.youtube.com/@김석용-m9f)")
+    L.append("")
+    L.append(f"## 출간 도서 ({len(books_sorted)}권)")
+    L.append("")
+    for b in books_sorted:
+        L.append(book_llms_line(b))
+    if upcoming_books:
+        L.append("")
+        L.append(f"## 출간 예정 ({len(upcoming_books)}권)")
+        L.append("")
+        for b in upcoming_books:
+            L.append(book_llms_line(b))
+    L.append("")
+    L.append(f"## 에세이 ({len(essays)}편)")
+    L.append("")
+    for p in essays:
+        L.append(post_line(p))
+    L.append("")
+    L.append(f"## 여행기 ({len(travels)}편)")
+    L.append("")
+    for p in travels:
+        L.append(post_line(p))
+    L.append("")
+    L.append("## 자주 묻는 질문")
+    L.append("")
+    for q, a in faq_items():
+        L.append(f"- Q. {md_text(q)} A. {md_text(a)}")
+    L.append("")
+    L.append("## 피드와 사이트맵")
+    L.append("")
+    L.append(f"- [RSS 피드 (feed.xml)]({BASE}/feed.xml): 새 글을 받아 보는 표준 RSS 2.0 피드")
+    L.append(f"- [사이트맵 (sitemap.xml)]({BASE}/sitemap.xml): 서재의 모든 글 주소")
+    L.append("")
+    path.write_text("\n".join(L), encoding="utf-8")
+
+
 if __name__ == "__main__":
     build_index()
     build_posts()
     build_seo_files()
+    build_feed()
+    build_llms_txt()
     print(f"built: index.html, {len(POSTS)} posts, {len(BOOKS)} books "
           f"({sum(1 for b in BOOKS if b.get('status') != 'upcoming')} published, "
-          f"{sum(1 for b in BOOKS if b.get('status') == 'upcoming')} upcoming)")
+          f"{sum(1 for b in BOOKS if b.get('status') == 'upcoming')} upcoming), "
+          "feed.xml, llms.txt")

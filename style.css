@@ -388,6 +388,35 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.35;
 .elsewhere a:hover { color: var(--accent); }
 .elsewhere a::before { content: "↗"; color: var(--accent-soft); font-size: .78rem; margin-right: .45rem; }
 
+/* ───────────── 자주 묻는 질문 */
+.faq { padding-top: 0; }
+.faq-list {
+  display: grid; gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  align-items: stretch;
+}
+.faq-item {
+  background: var(--card); border: 1px solid var(--line-soft);
+  border-radius: var(--radius); padding: 1.2rem 1.3rem 1.25rem;
+  box-shadow: 0 18px 26px -28px rgba(70, 40, 20, .5);
+  min-width: 0;
+}
+.faq-q {
+  display: flex; align-items: baseline; gap: .5rem;
+  font-size: 1.04rem; line-height: 1.6; color: var(--ink); margin: 0 0 .6rem;
+}
+.faq-q::before {
+  content: "Q."; flex: none;
+  font-family: var(--sans); font-size: .74rem; font-weight: 700; letter-spacing: .04em;
+  color: var(--accent);
+}
+.faq-a {
+  margin: 0; padding-left: .95rem; border-left: 2px solid var(--line-soft);
+  font-family: var(--serif); font-size: .93rem; line-height: 1.95; color: var(--ink-2);
+}
+.faq-more { margin: 1.5rem 0 0; font-size: .88rem; }
+.faq-more a { color: var(--accent); }
+
 /* ───────────── 꼬리말 */
 .site-foot { border-top: 1px solid var(--line-soft); margin-top: 2rem; padding: 3rem 1.25rem 3.4rem; }
 .foot-inner { max-width: var(--max); margin: 0 auto; text-align: center; }
@@ -499,6 +528,10 @@ h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.35;
   .hero h1 { letter-spacing: .18em; text-indent: .18em; }
   .prose { line-height: 2; }
   .pn { font-size: .86rem; }
+
+  .faq-item { padding: 1.05rem 1.1rem 1.1rem; }
+  .faq-q { font-size: .98rem; }
+  .faq-a { font-size: .9rem; line-height: 1.9; }
 }
 
 @media (max-width: 359px) {

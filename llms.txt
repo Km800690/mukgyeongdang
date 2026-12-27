@@ -1,0 +1,91 @@
+# 묵경당 · 김석용의 서재
+
+> 김석용 작가의 공식 서재 묵경당입니다. 낮에는 요양보호사로 일하고 새벽에는 책을 읽고 글을 씁니다. 돌봄 현장에서 만난 사람들과 그 가족의 마음, 늙어가는 일에 대한 생각, 읽고 난 뒤의 질문을 에세이와 전자책으로 씁니다. 이 파일은 AI 검색과 답변 서비스가 서재의 책과 글을 정확히 읽고 인용할 수 있도록 정리한 안내입니다.
+
+## 서재
+
+- [묵경당 · 김석용의 서재](https://km800690.github.io/mukgyeongdang/): 출간 도서 16권과 에세이·여행기 글 31편을 모은 공식 홈페이지
+- [출간 도서 목록](https://km800690.github.io/mukgyeongdang/#books): 책별 부제·ISBN·발행일·구매 가능한 서점 링크
+- [작가 소개](https://km800690.github.io/mukgyeongdang/#about): 김석용 작가와 이 서재의 이야기
+- [자주 묻는 질문](https://km800690.github.io/mukgyeongdang/#faq): 구매 방법, 주제, 발행 주기, 신간 안내
+
+## 작가
+
+- 김석용: 경북 영덕의 바닷가 마을에서 자랐습니다. 영남대학교에서 국어국문학을 공부하고 열다섯 해를 해외에서 보냈습니다. 지금은 요양보호사로 일하며 새벽에는 책을 읽고 글을 씁니다. 돌봄 현장에서 배운 것은 대부분의 돌봄이 손톱을 깎고 물 한 잔을 건네는 작은 일이라는 점이었습니다.
+- 주로 쓰는 주제: 요양원 돌봄 현장과 가족의 마음, 예순 이후의 삶과 관계, AI 시대의 글쓰기와 독서, 남도 여행기
+
+## 공식 채널
+
+- [브런치 · 화려한명사 김석용](https://brunch.co.kr/@km800690)
+- [티스토리 · 슬기로운 시니어 생활백서](https://idea7033.tistory.com)
+- [네이버 블로그 · 돌봄인생학교](https://blog.naver.com/kimsukyong-no1)
+- [네이버 블로그 · 화려한명사 김석용](https://blog.naver.com/ibin0130)
+- [유튜브 · 김석용](https://www.youtube.com/@김석용-m9f)
+
+## 출간 도서 (16권)
+
+- 제16권 《복도의 끝, 삶의 마지막 문턱》 | 돌봄 · 지은이 김석용 · 작가와 · 2026.12.25 출판 등록 · ISBN 미발급 | 출판 등록 완료, 서점 판매 링크 준비 중
+- 제15권 《부모님 돌봄 실전 안내》 — 아는 만큼, 곁에 오래 머문다. | 돌봄 · 지은이 김석용, 무즈 AI · 작가와 · 2026.12.24 출판 등록 · ISBN 미발급 | 출판 등록 완료, 서점 판매 링크 준비 중
+- 제14권 《나는 아직 삶의 한가운데에 있다》 — 삶의 한가운데는 젊은 날에만 있는 자리가 아니었습니다. 지금 이 자리도, 여전히 한가운데입니다. | 에세이 · 지은이 김석용 · 운해(AI) · 작가와 · 2026.12.26 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791143843401 | 서점: [북큐브](https://www.bookcube.com/detail.asp?series_num=926102457) · [교보eBook](https://ebook-product.kyobobook.co.kr/ebook/E000013990533) · [리디북스](https://ridibooks.com/books/5273016609)
+- 제13권 《길 위에 마음을 두고 왔다》 — 낯선 풍경 속에서 다시 만난 나의 시간 | 여행 · 지은이 김석용 · AI · 작가와 · 2026.05.15 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791143804402 | 서점: [예스24](https://www.yes24.com/product/goods/189439837) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012977303) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408756448) · [리디북스](https://ridibooks.com/books/5273014227)
+- 제12권 《어떤 어른으로 늙어갈 것인가》 | 에세이 · 지은이 김석용 · AI · 작가와 · 2026.12.10 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791143839558 | 서점: [예스24](https://www.yes24.com/product/goods/204359945) · [리디북스](https://ridibooks.com/books/5273016473)
+- 제11권 《흔들려도 품위 있게》 — 흔들리는 삶 앞에서도 끝내 사람다움을 지키는 마음의 기록 | 에세이 · 지은이 김석용 · AI · 작가와 · 2026.05.20 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791143804419 | 서점: [예스24](https://www.yes24.com/product/goods/189499002) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012984833) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=408756446) · [리디북스](https://ridibooks.com/books/5273014236)
+- 제10권 《예순의 다정함은 조용하다》 — 소란스러운 세상에서 단단한 어른으로 나이 드는 법 | 에세이 · 지은이 김석용 · 작가와 · 2026.04.28 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791143801746 | 서점: [예스24](https://www.yes24.com/product/goods/188192270) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012891725) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391713063) · [리디북스](https://ridibooks.com/books/5273014104)
+- 제9권 《마음의 기울기》 — 기울어진 채로 살아가는 법 | 에세이 · 지은이 김석용 · AI · 작가와 · 2026.04.22 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791143800879 | 서점: [예스24](https://www.yes24.com/product/goods/187572069) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012869526) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391659985) · [리디북스](https://ridibooks.com/books/5273014072)
+- 제8권 《하루의 끝은 당신》 — 아픈 시간을 지나며 사랑과 위로를 다시 배우는 마음의 기록 | 에세이 · 지은이 김석용 · 운해(ChatGPT) · 작가와 · 2026.04.15 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791143800251 | 서점: [예스24](https://www.yes24.com/product/goods/186956776) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012848656) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=391026169) · [리디북스](https://ridibooks.com/books/5273014016)
+- 제7권 《천천히 끝까지》 — 요양보호사가 쓴 노인돌봄 에세이 | 돌봄 · 지은이 김석용 · 라일리(Claude) · 작가와 · 2026.04.07 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142199172 | 서점: [예스24](https://www.yes24.com/product/goods/184637590) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012785261) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=390039350) · [리디북스](https://ridibooks.com/books/5273013916)
+- 제6권 《요양원의 창가에는 매일 다른 봄이 옵니다》 — 6년 차 남자 요양보호사가 대신 전하는, 부치지 못한 어르신들의 편지 | 돌봄 · 지은이 김석용 · 윤슬(Gemini) · 작가와 · 2026.03.12 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142196294 | 서점: [예스24](https://www.yes24.com/product/goods/182648373) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012700109) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=388309578) · [리디북스](https://ridibooks.com/books/5273013733)
+- 제5권 《AI 시대 끝까지 질문하는 사람으로 산다는 것》 — 도구가 되지 않기 위해 늙어서도 싸워야 하는 이유 | AI·글쓰기 · 지은이 김석용 · 운해 · 라일리 · 작가와 · 2025.12.30 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142182105 | 서점: [예스24](https://www.yes24.com/product/goods/172562070) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012387796) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=383448037) · [리디북스](https://ridibooks.com/books/5273012830)
+- 제4권 《하루30분 가족돌봄 시스템》 — 위기 대비부터 회복까지 집에서 바로 쓰는 체크리스트와 템플릿 | 돌봄 · 지은이 김석용 · 작가와 · 2025.12.05 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142174278 | 서점: [예스24](https://www.yes24.com/product/goods/167645198) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012282308) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=379680343) · [리디북스](https://ridibooks.com/books/5273012150)
+- 제3권 《AI와 함께 시작한 두번째 인생》 — 20년 작가가 알려주는 AI 글쓰기 실전 노하우 | AI·글쓰기 · 지은이 김석용 · 작가와 · 2025.11.07 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142168529 | 서점: [예스24](https://www.yes24.com/product/goods/164524022) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012173055) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=376988884) · [리디북스](https://ridibooks.com/books/5273011608) · [원스토리](https://onestory.co.kr/detail/H048734910)
+- 제2권 《요양보호사 끝까지 함께》 — 남자가 본 5년의 돌봄 현장 | 돌봄 · 지은이 김석용 · 운해 · 라일리 · 작가와 · 2025.10.17 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142163159 | 서점: [예스24](https://www.yes24.com/product/goods/159382390) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078046) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071297) · [리디북스](https://ridibooks.com/books/5273011223) · [원스토리](https://onestory.co.kr/detail/H048665183)
+- 제1권 《돌봄 끝까지 함께 걷는 길》 — 작은 손길이 지켜내는 존엄과 삶의 이야기 | 돌봄 · 지은이 김석용 · 운해 · 라일리 · 작가와 · 2025.10.17 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142163876 | 서점: [예스24](https://www.yes24.com/product/goods/159382353) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078005) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071292) · [원스토리](https://onestory.co.kr/detail/H048665173)
+
+## 에세이 (29편)
+
+- 2026.12.28 · 에세이 · [한 해의 마지막 월요일, 열쇠 꾸러미를 들여다보며](https://km800690.github.io/mukgyeongdang/posts/yeolsoe-kkureomi.html) — 한 해의 마지막 월요일 아침, 서랍장 맨 아래 칸에서 나온 낡은 열쇠 다섯 자루. 문이 없어진 열쇠도 버리지 못하는 마음을 담은 기록.
+- 2026.12.27 · 에세이 · [한 해의 마지막 일요일, 주머니 속 동전 세 닢](https://km800690.github.io/mukgyeongdang/posts/dongjeon-se-nip.html) — 한 해의 마지막 일요일 아침, 외투 주머니에서 나온 동전 세 닢. 가장 조용한 돈처럼 주머니 속에 쌓인 작은 시간들의 무게를 세어 본 기록.
+- 2026.12.26 · 에세이 · [연말 마지막 주말, 제설함의 소금을 보며](https://km800690.github.io/mukgyeongdang/posts/yeonmal-majimak-jumal-jeeseolham.html) — 연말 마지막 주말, 언덕길 제설함의 소금 자루를 들여다보며. 내일 눈이 와도 누군가 넘어지지 않도록 미리 손을 쓰는 겨울의 마음을 적은 기록.
+- 2026.12.25 · 에세이 · [성탄 아침, 손으로 쓴 크리스마스 카드](https://km800690.github.io/mukgyeongdang/posts/seongtan-achim-kadeu.html) — 성탄 아침, 전날 사 둔 카드 상자를 열며 다시 손으로 카드를 쓰기로 했다. 인사가 빨라진 세월을 지나 오래된 친구와 동료, 아내에게 세 줄을 적는 기록.
+- 2026.12.24 · 에세이 · [성탄 전야, 엉킨 전구 줄을 푸는 오후](https://km800690.github.io/mukgyeongdang/posts/seongtan-jeonya-jeongu-jul.html) — 성탄 전야 오후, 장롱 위 상자에서 꺼낸 전구 줄이 한 덩어리로 엉켜 있었다. 한 해를 마무리하는 손으로 엉킨 줄을 풀고, 꺼진 전구 한 알을 갈아 끼우는 기록.
+- 2026.12.23 · 에세이 · [올해 읽은 책 중 다시 펼치고 싶은 한 권](https://km800690.github.io/mukgyeongdang/posts/olhae-ilgeun-chaek-dasi-pyeolchigo-sipeun-han-gwon.html) — 연말 책장 앞에서 손이 오래 머무는 한 권, 장재형의 『마흔에 읽는 니체』를 다시 펼치는 마음.
+- 2026.12.23 · 에세이 · [겨울 외투의 단추를 꿰매는 오후](https://km800690.github.io/mukgyeongdang/posts/gyeoul-ot-danchu.html) — 겨울 외투의 단추 하나가 실 한 가닥에 매달려 있었다. 어머니의 단추 통, 요양원 어르신의 외투 깃, 그리고 단추 하나가 온기를 지킨다는 것에 대한 기록.
+- 2026.12.22 · 에세이 · [동지 아침, 밤새 불려 둔 붉은 팥을 건지며](https://km800690.github.io/mukgyeongdang/posts/dongji-achimi-pat.html) — 동지 아침, 밤새 찬물에 불려 둔 붉은 팥을 건지며 어머니의 말씀을 떠올린다. 팥은 불보다 먼저 물의 시간을 견뎌야 속까지 고르게 무른다는 것. 성급한 불길 대신 말없는 기다림이 굳은 것을 푸는 힘이라는 기록.
+- 2026.12.21 · 에세이 · [책갈피가 멈춘 자리](https://km800690.github.io/mukgyeongdang/posts/chaekgalpi-meomchun-jari.html) — 책을 덮을 때 책갈피를 바로 끼우지 않는다. 읽던 페이지를 한 번 더 보고, 마음에 남은 문장이 어느 쪽에 있었는지 가늠한 뒤에야 넣는다. 책갈피가 멈춘 자리는 끝이 아니라, 다음 독서가 시작되는 자리라는 기록.
+- 2026.12.21 · 에세이 · [한 짝만 남은 장갑](https://km800690.github.io/mukgyeongdang/posts/han-jjak-jang-gap.html) — 현관 서랍에는 겨울 장갑이 한 짝씩 모여 있다. 짝을 잃은 장갑 상자를 버리지 말라는 아내, 요양원에서 다른 어르신 손에 건너간 한 짝. 예순여섯이 되어 남은 한 짝으로 겨울을 나는 법을 배우는 기록.
+- 2026.12.20 · 에세이 · [붕어빵을 식혀 먹는 나이](https://km800690.github.io/mukgyeongdang/posts/bungeoppang-sikyeo.html) — 겨울 오후 시장 입구의 붕어빵. 갓 구운 것은 뜨거워 호호 불며 먹었지만 이제는 주머니에 넣어 식혀 먹는다. 뜨거운 것을 기다릴 줄 아는 것도 나이가 되어 배운 일이다. 요양원 어르신들과 나누는 겨울 오후의 기록.
+- 2026.12.19 · 에세이 · [동지 팥죽을 끓이는 밤](https://km800690.github.io/mukgyeongdang/posts/dongji-patjuk.html) — 동지가 사흘 앞이다. 올해 동지는 음력 11월 14일 중동지라 팥죽을 쑤는 해다. 새벽에 팥을 씻던 어머니의 손, 솥에 끓는 붉은 팥죽, 요양원의 작은 종이컵 팥죽. 가장 긴 밤은 끝이 아니라 반환점이다.
+- 2026.12.18 · 에세이 · [국밥집에서 국물을 남기는 나이](https://km800690.github.io/mukgyeongdang/posts/gukbap-gukmul.html) — 겨울 오전 시장 국밥집. 예전엔 국물까지 다 마셨는데 이제는 반쯤에서 숟가락을 놓는다. 양이 줄어드는 것을 게으름이라 여겼던 시간을 지나, 몸이 먼저 아는 양을 배우는 예순여섯의 기록.
+- 2026.12.17 · 에세이 · [겨울 바다의 파래를 뜯던 손](https://km800690.github.io/mukgyeongdang/posts/parae-son.html) — 영덕 겨울 바다, 바위에 붙은 파래를 긁어 담던 어머니의 손. 소금기로 갈라진 그 손은 이제 요양원 어르신의 손과 겹친다. 예순여섯, 고향 바다의 겨울에 대하여.
+- 2026.12.16 · 에세이 · [야자수 한 봉지의 점심 — 『애플 인 차이나』를 덮으며](https://km800690.github.io/mukgyeongdang/posts/yajasu-jeomsim.html) — 인도네시아 현지 직원들의 야자수 한 봉지 점심에서 요양원의 식사 시간까지. 『애플 인 차이나』를 덮고 떠오른, 일하는 사람과 나이 든 사람의 한 끼에 대한 기록.
+- 2026.12.16 · 에세이 · [첫차를 기다리는 사람들](https://km800690.github.io/mukgyeongdang/posts/cheotcha-gidarineun.html) — 겨울 새벽 다섯 시 정류장에는 서넛이 서 있다. 아무도 시간표를 보지 않는다. 하루를 남보다 먼저 시작하는 사람들에게는 짜증이 없다. 예순여섯, 첫차를 기다리는 시간에 대하여.
+- 2026.12.15 · 에세이 · [잊어지더라도, 나는 오늘 책을 편다 — 『AI 국부론』을 읽는 새벽](https://km800690.github.io/mukgyeongdang/posts/ai-gukburon.html) — 다 읽고 나면 금세 잊힐지도 모르는 책을, 왜 매일 새벽 다시 펼쳐드는가. 잊힌 문장도 삶의 결을 다듬는다는, 『AI 국부론』을 읽는 새벽의 기록.
+- 2026.12.15 · 에세이 · [목욕탕 탕에 발을 담글 때](https://km800690.github.io/mukgyeongdang/posts/mokyoktang-tang.html) — 겨울 저녁 목욕탕 유리문에 김이 서린다. 아버지 등에 올라타듯 때를 밀던 손이, 아버지가 늙으신 뒤에는 금방 닿았다. 예순여섯, 등을 씻는 일에 대하여.
+- 2026.12.14 · 에세이 · [엘리베이터 안의 십 초](https://km800690.github.io/mukgyeongdang/posts/elevator-sip-cho.html) — 이름은 몰라도 몇 층에서 사는지는 아는 사이. 예순여섯, 아침 엘리베이터에서 층수 버튼을 먼저 누르는 사람의 십 초.
+- 2026.12.14 · 에세이 · [대한민국 돈의 역사, 1997년에 멈춰 섰다](https://km800690.github.io/mukgyeongdang/posts/don-ui-yeoksa.html) — 돈의 역사를 읽다가 1997년에서 멈춰 섰다. 그해 나는 솔트레이크시티에서 일하고 있었다.
+- 2026.12.13 · 에세이 · [책문, 읽기 싫었던 책을 끝까지 읽었다](https://km800690.github.io/mukgyeongdang/posts/chaekmun.html) — 읽기 싫었던 책을 보름 붙잡고 끝까지 읽었다. 왕의 질문은 오늘을 향하고, 귀뚜라미 소리가 남았다.
+- 2026.12.12 · 에세이 · [축령산 벤치에 가을이 앉아 있었다](https://km800690.github.io/mukgyeongdang/posts/chukryeongsan-bench.html) — 낙엽이 소복이 쌓인 빈 벤치 앞에서, 비워진 자리에 빛이 고이는 법을 배웁니다.
+- 2026.12.12 · 에세이 · [이발소 의자에 앉으면 잠이 오는 이유](https://km800690.github.io/mukgyeongdang/posts/ibal-so-ui-ja.html) — 예약도 없고 아무것도 묻지 않는 이발소에서, 머리를 맡긴 삼십 분이 하루의 자세를 바꿉니다.
+- 2026.12.08 · 에세이 · [겨울비가 그친 아침](https://km800690.github.io/mukgyeongdang/posts/winter-rain-morning.html) — 비가 그친 아침, 젖은 길과 창가에 남은 물방울을 바라봅니다.
+- 2026.12.07 · 에세이 · [《하루의 끝은 당신》 책 소개](https://km800690.github.io/mukgyeongdang/posts/haru-ui-kkeut.html) — 하루가 끝날 때, 문득 안부를 묻고 싶은 사람이 있습니다.
+- 2026.12.05 · 에세이 · [손톱을 깎는 저녁](https://km800690.github.io/mukgyeongdang/posts/trimming-nails.html) — 요양원에서 손톱을 깎는 일은 작고 조용합니다. 묻는 몇 초가 그날의 하루를 조금 다르게 만듭니다.
+- 2026.12.02 · 에세이 · [겨울을 기다리며](https://km800690.github.io/mukgyeongdang/posts/waiting-for-winter.html) — 달력은 이미 겨울인데, 나는 아직 겨울을 기다린다.
+- 2026.10.28 · 에세이 · [다 읽었다는 말 뒤에](https://km800690.github.io/mukgyeongdang/posts/after-reading.html) — 책 한 권을 다 읽었다는 말보다, 내 삶을 잘 모르겠다는 말이 더 오래 남았습니다.
+- 2026.09.18 · 에세이 · [잡독하는 사람의 가을 저녁](https://km800690.github.io/mukgyeongdang/posts/autumn-evening.html) — 목요일 저녁, 퇴근해서 밥을 먹고 다시 책을 펼친다. 베란다 문으로 가을바람이 들어온다.
+
+## 여행기 (2편)
+
+- 2026.10.30 · 여행기 · [바다를 건너 만난 청산도](https://km800690.github.io/mukgyeongdang/posts/cheongsando.html) — 완도항에서 배를 타고 아내와 함께 둘러본 시월의 청산도.
+- 2026.10.30 · 여행기 · [함평으로 가는 동안](https://km800690.github.io/mukgyeongdang/posts/hampyeong.html) — 잠깐 쉬었다가 다시 떠난 곳. 남도로 가는 첫 기록에 군산휴게소를 남겨둡니다.
+
+## 자주 묻는 질문
+
+- Q. 김석용 작가의 책은 어디서 구매할 수 있나요? A. 출간 도서 각 책 아래 서점 단추(예스24·교보문고·알라딘·리디북스·북큐브·원스토리 등 실제 유통 확인된 서점)를 통해 전자책(ePub)으로 바로 만나실 수 있습니다. 서점마다 유통 여부가 달라 판매 중인 서점만 연결했습니다.
+- Q. 어떤 주제의 책과 글을 쓰시나요? A. 요양원 돌봄 현장과 가족의 마음, 예순 이후의 삶과 관계, AI 시대의 글쓰기와 독서, 남도 여행기를 씁니다.
+- Q. 묵경당의 글은 얼마나 자주 올라오나요? A. 매일 아침 새 에세이 또는 여행기가 한 편씩 올라오며, feed.xml(RSS)을 통해 새 글을 받아 보실 수 있습니다.
+- Q. 서점에 아직 보이지 않는 신간은 언제 볼 수 있나요? A. 출판 등록 직후의 신간(제15권·제16권 등)은 서점 검수·유통 반영이 끝나는 대로 이 서재에 구매 단추를 연결합니다.
+
+## 피드와 사이트맵
+
+- [RSS 피드 (feed.xml)](https://km800690.github.io/mukgyeongdang/feed.xml): 새 글을 받아 보는 표준 RSS 2.0 피드
+- [사이트맵 (sitemap.xml)](https://km800690.github.io/mukgyeongdang/sitemap.xml): 서재의 모든 글 주소

@@ -18,6 +18,8 @@ mukgyeongdang-site/
 │   ├─ books.json      ← 출간 도서 목록 (제목·부제·지은이·발행일·ISBN·서점 링크)
 │   └─ posts.json      ← 글 목록 (제목·갈래·날짜·본문 문단)
 ├─ build.py            ← content/*.json 을 읽어 index.html 과 posts/*.html 을 다시 만든다
+├─ feed.xml            ← build.py 가 만든 RSS 2.0 피드 (최신 글 전체)
+├─ llms.txt            ← build.py 가 만든 AI 검색·답변 서비스용 서재 안내
 ├─ style.css
 ├─ script.js           ← 도서 갈래 고르기, 서재 검색
 └─ robots.txt
@@ -31,6 +33,8 @@ mukgyeongdang-site/
    (`id` 는 주소가 되므로 영문 소문자·하이픈, `genre` 는 `에세이` 또는 `여행기`)
 2. 그림을 `images/posts/` 에 넣고 `cover` 에 경로를 적습니다.
 3. `python3 build.py` 를 실행합니다.
+   (index.html, posts/*.html, sitemap.xml, feed.xml, llms.txt 가 함께 다시 만들어집니다.
+   홈의 ‘자주 묻는 질문’ 문구와 FAQPage JSON-LD 는 build.py 의 `faq_items()` 한곳에 있습니다.)
 
 **책을 더할 때**
 
