@@ -4,7 +4,7 @@
 
 ## 서재
 
-- [묵경당 · 김석용의 서재](https://km800690.github.io/mukgyeongdang/): 출간 도서 16권과 에세이·여행기 글 33편을 모은 공식 홈페이지
+- [묵경당 · 김석용의 서재](https://km800690.github.io/mukgyeongdang/): 출간 도서 16권과 에세이·여행기 글 34편을 모은 공식 홈페이지
 - [출간 도서 목록](https://km800690.github.io/mukgyeongdang/#books): 책별 부제·ISBN·발행일·구매 가능한 서점 링크
 - [작가 소개](https://km800690.github.io/mukgyeongdang/#about): 김석용 작가와 이 서재의 이야기
 - [자주 묻는 질문](https://km800690.github.io/mukgyeongdang/#faq): 구매 방법, 주제, 발행 주기, 신간 안내
@@ -41,8 +41,9 @@
 - 제2권 《요양보호사 끝까지 함께》 — 남자가 본 5년의 돌봄 현장 | 돌봄 · 지은이 김석용 · 운해 · 라일리 · 작가와 · 2025.10.17 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142163159 | 서점: [예스24](https://www.yes24.com/product/goods/159382390) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078046) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071297) · [리디북스](https://ridibooks.com/books/5273011223) · [원스토리](https://onestory.co.kr/detail/H048665183)
 - 제1권 《돌봄 끝까지 함께 걷는 길》 — 작은 손길이 지켜내는 존엄과 삶의 이야기 | 돌봄 · 지은이 김석용 · 운해 · 라일리 · 작가와 · 2025.10.17 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142163876 | 서점: [예스24](https://www.yes24.com/product/goods/159382353) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078005) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071292) · [원스토리](https://onestory.co.kr/detail/H048665173)
 
-## 에세이 (31편)
+## 에세이 (32편)
 
+- 2026.12.29 · 에세이 · [한 해의 마지막 화요일, 두 분 빠른 벽시계](https://km800690.github.io/mukgyeongdang/posts/byeok-sigye-du-bun.html) — 한 해의 마지막 화요일, 별내동은 맑고 영하 칠 도. 아침마다 두 분씩 빠른 거실 벽시계와 요양원에서 시간을 묻는 어르신들. 남은 두 분은 서두르라는 채찍이 아니라 내가 먼저 하루를 시작해도 좋다는 허락이다.
 - 2026.12.28 · 에세이 · [가족과 일상의 위로, 아무 일 없는 하루가 남기는 것들](https://km800690.github.io/mukgyeongdang/posts/amu-il-eomneun-haru.html) — 아무 일 없이 지나간 하루와 가족의 조용한 안부가 남기는 위로. 창틀의 찻잔 두 개와 현관의 신발 두 켤레를 바라보며 하루의 끝을 그려 보는 김석용 작가의 에세이.
 - 2026.12.28 · 에세이 · [한 해의 마지막 월요일 아침, 눈이 먼저 다녀간 길](https://km800690.github.io/mukgyeongdang/posts/nun-i-meonjeo-danyeogan-gil.html) — 한 해의 마지막 월요일 새벽, 밤새 내린 눈을 밟고 별내동에서 요양원으로 가는 출근길. 조용하고 흰 길 위에 남긴 발자국처럼 또렷한 하루를 바라는 기록.
 - 2026.12.28 · 에세이 · [한 해의 마지막 월요일, 열쇠 꾸러미를 들여다보며](https://km800690.github.io/mukgyeongdang/posts/yeolsoe-kkureomi.html) — 한 해의 마지막 월요일 아침, 서랍장 맨 아래 칸에서 나온 낡은 열쇠 다섯 자루. 문이 없어진 열쇠도 버리지 못하는 마음을 담은 기록.
