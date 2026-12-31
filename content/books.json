@@ -6,15 +6,28 @@
     "subtitle": "",
     "author": "김석용",
     "publisher": "작가와",
-    "format": "",
-    "price": "",
-    "published": "",
+    "format": "전자책(ePub)",
+    "price": "10,000원",
+    "published": "2026-12-31",
     "registered": "2026-12-25",
-    "isbn": "",
+    "isbn": "9791143846068",
     "category": "돌봄",
-    "status": "new",
-    "note": "2026년 12월 25일 작가와 출판사에 출판 등록했습니다. 출간 예정일은 2026년 12월 31일이며, 서점 구매 링크는 확인되는 대로 연결합니다.",
-    "stores": []
+    "status": "on-sale",
+    "note": "2026년 12월 25일 작가와에 출판 등록, 12월 31일 출간.",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/208248414"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273016810"
+      },
+      {
+        "name": "북큐브",
+        "url": "https://www.bookcube.com/detail.asp?series_num=926105930"
+      }
+    ]
   },
   {
     "no": 15,
@@ -28,9 +41,22 @@
     "published": "2026-12-30",
     "isbn": "9791143845214",
     "category": "돌봄",
-    "status": "new",
-    "note": "2026년 12월 24일 작가와에 출판 등록, 12월 30일 출간. 서점 등록이 확인되는 대로 구매 단추를 연결합니다.",
-    "stores": [],
+    "status": "on-sale",
+    "note": "2026년 12월 24일 작가와에 출판 등록, 12월 30일 출간.",
+    "stores": [
+      {
+        "name": "예스24",
+        "url": "https://www.yes24.com/product/goods/208248540"
+      },
+      {
+        "name": "리디북스",
+        "url": "https://ridibooks.com/books/5273016833"
+      },
+      {
+        "name": "북큐브",
+        "url": "https://www.bookcube.com/detail.asp?series_num=926105936"
+      }
+    ],
     "registered": "2026-12-24"
   },
   {
