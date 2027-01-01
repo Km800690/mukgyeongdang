@@ -4,7 +4,7 @@
 
 ## 서재
 
-- [묵경당 · 김석용의 서재](https://km800690.github.io/mukgyeongdang/): 출간 도서 16권과 에세이·여행기 글 44편을 모은 공식 홈페이지
+- [묵경당 · 김석용의 서재](https://km800690.github.io/mukgyeongdang/): 출간 도서 16권과 에세이·여행기 글 45편을 모은 공식 홈페이지
 - [출간 도서 목록](https://km800690.github.io/mukgyeongdang/#books): 책별 부제·ISBN·발행일·구매 가능한 서점 링크
 - [작가 소개](https://km800690.github.io/mukgyeongdang/#about): 김석용 작가와 이 서재의 이야기
 - [자주 묻는 질문](https://km800690.github.io/mukgyeongdang/#faq): 구매 방법, 주제, 발행 주기, 신간 안내
@@ -41,8 +41,9 @@
 - 제2권 《요양보호사 끝까지 함께》 — 남자가 본 5년의 돌봄 현장 | 돌봄 · 지은이 김석용 · 운해 · 라일리 · 작가와 · 2025.10.17 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142163159 | 서점: [예스24](https://www.yes24.com/product/goods/159382390) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078046) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071297) · [리디북스](https://ridibooks.com/books/5273011223) · [원스토리](https://onestory.co.kr/detail/H048665183)
 - 제1권 《돌봄 끝까지 함께 걷는 길》 — 작은 손길이 지켜내는 존엄과 삶의 이야기 | 돌봄 · 지은이 김석용 · 운해 · 라일리 · 작가와 · 2025.10.17 발행 · 전자책(ePub) · 정가 10,000원 · ISBN 9791142163876 | 서점: [예스24](https://www.yes24.com/product/goods/159382353) · [교보문고](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000012078005) · [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375071292) · [원스토리](https://onestory.co.kr/detail/H048665173)
 
-## 에세이 (42편)
+## 에세이 (43편)
 
+- 2027.01.02 · 에세이 · [순천에서 보내는 새해 둘째 날](https://km800690.github.io/mukgyeongdang/posts/suncheoneseo-bonaeneun-saehae-duljjae-nal.html) — 새해 둘째 날, 순천에서 보내는 조용한 아침. 첫날의 인사가 지나간 자리에 한 해를 어떻게 살 것인지가 천천히 다가오는 김석용 작가의 에세이.
 - 2027.01.01 · 에세이 · [새해 첫날, 서재에서 여는 한 해](https://km800690.github.io/mukgyeongdang/posts/saehae-cheotnal-seojaeeseo-yeoneun-hanhae.html) — 새해 첫날, 묵경당 서재의 불을 켜고 책상 앞에 앉아 한 해를 여는 김석용 작가의 에세이. 매일 한 편을 쓰고 한 권을 읽으며 돌봄 현장의 이야기를 이어 가겠다는 새해의 약속.
 - 2027.01.01 · 에세이 · [해가 바뀌는 밤, 연락처를 내려보며](https://km800690.github.io/mukgyeongdang/posts/haega-bakkwinneun-bam.html) — 해가 바뀌는 밤, 손전화에 새해 인사가 하나씩 도착한다. 연락처를 내려보며 명단은 해마다 짧아지고, 남아 있는 이름은 더 또렷해진다는 것을 알게 되는 예순여섯의 새해 첫 새벽.
 - 2026.12.31 · 에세이 · [노년의 품위와 마음 태도, 흔들려도 품위 있게 살아가는 법](https://km800690.github.io/mukgyeongdang/posts/noin-ui-pumwi-maeum-taedo.html) — 흔들리지 않는 삶은 없다. 대나무처럼 휘어지면서도 뿌리를 놓지 않는 노년의 품위와 마음 태도에 대한 김석용 작가의 에세이.
