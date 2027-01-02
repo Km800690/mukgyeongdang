@@ -138,6 +138,7 @@ def header(prefix=""):
       <a href="{prefix}index.html#books">출간 도서</a>
       <a href="{prefix}index.html#essays">에세이</a>
       <a href="{prefix}index.html#travels">여행기</a>
+      <a href="{prefix}index.html#poems">시</a>
       <a href="{prefix}index.html#about">작가 소개</a>
     </nav>
     <button class="search-open" type="button" aria-label="서재 검색 열기">
@@ -160,6 +161,7 @@ def footer(prefix=""):
       <a href="{prefix}index.html#books">출간 도서</a>
       <a href="{prefix}index.html#essays">에세이</a>
       <a href="{prefix}index.html#travels">여행기</a>
+      <a href="{prefix}index.html#poems">시</a>
       <a href="{prefix}index.html#about">작가 소개</a>
       <a href="{prefix}index.html#faq">자주 묻는 질문</a>
       <a href="{prefix}feed.xml" type="application/rss+xml">RSS</a>
@@ -366,6 +368,7 @@ def build_index():
     posts_sorted = POSTS_SORTED
     essays = [p for p in posts_sorted if p["genre"] == "에세이"]
     travels = [p for p in posts_sorted if p["genre"] == "여행기"]
+    poems = [p for p in posts_sorted if p["genre"] == "시"]
 
     cats = ["전체", "돌봄", "에세이", "AI·글쓰기", "여행"]
     chips = "".join(
@@ -389,6 +392,7 @@ def build_index():
         books_count_label += f" · 출간 예정 {upcoming_count}권"
     essay_cards = "".join(post_card(p) for p in essays)
     travel_cards = "".join(post_card(p) for p in travels)
+    poem_cards = "".join(post_card(p) for p in poems)
 
 
     ld_books = {
@@ -527,6 +531,16 @@ def build_index():
     </div>
   </section>
 
+  <section class="section" id="poems" aria-labelledby="poems-title">
+    <div class="section-head">
+      <p class="eyebrow">POEMS</p>
+      <h2 id="poems-title">시</h2>
+      <p class="section-lead">짧은 시편을 모아 두는 자리입니다.</p>
+    </div>
+    <div class="post-grid">{poem_cards}
+    </div>
+  </section>
+
   <section class="section about" id="about" aria-labelledby="about-title">
     <div class="about-grid">
       <figure class="about-photo">
@@ -655,7 +669,7 @@ def build_post(p, prev_post, next_post):
     body = f"""{header(prefix="../")}
 <main id="main" class="reader-wrap">
   <article class="reader">
-    <a class="back" href="../index.html#{"essays" if p["genre"] == "에세이" else "travels"}">&larr; 서가로 돌아가기</a>
+    <a class="back" href="../index.html#{"essays" if p["genre"] == "에세이" else "poems" if p["genre"] == "시" else "travels"}">&larr; 서가로 돌아가기</a>
     <header class="reader-head">
       <p class="tag">{esc(p["genre"])}</p>
       <h1>{esc(p["title"])}</h1>
@@ -671,7 +685,7 @@ def build_post(p, prev_post, next_post):
       {nav_prev}
       {nav_next}
     </nav>
-    <a class="back back-bottom" href="../index.html#{"essays" if p["genre"] == "에세이" else "travels"}">&larr; 서가로 돌아가기</a>
+    <a class="back back-bottom" href="../index.html#{"essays" if p["genre"] == "에세이" else "poems" if p["genre"] == "시" else "travels"}">&larr; 서가로 돌아가기</a>
   </article>
 </main>
 {search_dialog(prefix="../")}
@@ -806,6 +820,7 @@ def build_llms_txt():
     posts_sorted = sorted(POSTS, key=sort_date, reverse=True)
     essays = [p for p in posts_sorted if p["genre"] == "에세이"]
     travels = [p for p in posts_sorted if p["genre"] == "여행기"]
+    poems = [p for p in posts_sorted if p["genre"] == "시"]
 
     def post_line(p):
         return (
@@ -867,6 +882,11 @@ def build_llms_txt():
     L.append(f"## 여행기 ({len(travels)}편)")
     L.append("")
     for p in travels:
+        L.append(post_line(p))
+    L.append("")
+    L.append(f"## 시 ({len(poems)}편)")
+    L.append("")
+    for p in poems:
         L.append(post_line(p))
     L.append("")
     L.append("## 자주 묻는 질문")
