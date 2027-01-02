@@ -4,7 +4,7 @@
 
 ## 서재
 
-- [묵경당 · 김석용의 서재](https://km800690.github.io/mukgyeongdang/): 출간 도서 16권과 에세이·여행기 글 48편을 모은 공식 홈페이지
+- [묵경당 · 김석용의 서재](https://km800690.github.io/mukgyeongdang/): 출간 도서 16권과 에세이·여행기 글 49편을 모은 공식 홈페이지
 - [출간 도서 목록](https://km800690.github.io/mukgyeongdang/#books): 책별 부제·ISBN·발행일·구매 가능한 서점 링크
 - [작가 소개](https://km800690.github.io/mukgyeongdang/#about): 김석용 작가와 이 서재의 이야기
 - [자주 묻는 질문](https://km800690.github.io/mukgyeongdang/#faq): 구매 방법, 주제, 발행 주기, 신간 안내
@@ -89,8 +89,9 @@
 - 2026.10.28 · 에세이 · [다 읽었다는 말 뒤에](https://km800690.github.io/mukgyeongdang/posts/after-reading.html) — 책 한 권을 다 읽었다는 말보다, 내 삶을 잘 모르겠다는 말이 더 오래 남았습니다.
 - 2026.09.18 · 에세이 · [잡독하는 사람의 가을 저녁](https://km800690.github.io/mukgyeongdang/posts/autumn-evening.html) — 목요일 저녁, 퇴근해서 밥을 먹고 다시 책을 펼친다. 베란다 문으로 가을바람이 들어온다.
 
-## 여행기 (3편)
+## 여행기 (4편)
 
+- 2027.01.02 · 여행기 · [순천 큰처형님댁에 내린 눈](https://km800690.github.io/mukgyeongdang/posts/suncheon-nun.html) — 순천을 오래도록 왔다 갔지만 겨울에 이렇게 많이 내린 눈은 처음입니다. 눈이 너무 좋습니다. 내 나이에 아직도 눈을 좋아한다니.
 - 2027.01.02 · 여행기 · [순천을 걷다](https://km800690.github.io/mukgyeongdang/posts/suncheoneul-geotda.html) — 새해 인사하러 온 순천에서 개울 산책길과 오래된 골목, 한글학당 간판을 지나며 천천히 걸은 아침 기록.
 - 2026.10.30 · 여행기 · [바다를 건너 만난 청산도](https://km800690.github.io/mukgyeongdang/posts/cheongsando.html) — 완도항에서 배를 타고 아내와 함께 둘러본 시월의 청산도.
 - 2026.10.30 · 여행기 · [함평으로 가는 동안](https://km800690.github.io/mukgyeongdang/posts/hampyeong.html) — 잠깐 쉬었다가 다시 떠난 곳. 남도로 가는 첫 기록에 군산휴게소를 남겨둡니다.
